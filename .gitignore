@@ -11,3 +11,7 @@ __pycache__/
 *.db
 artifacts/
 config.py
+.ipynb_checkpoints/
+database
+documents
+agent_analysis.ipynb
