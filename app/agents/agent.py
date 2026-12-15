@@ -1,7 +1,7 @@
 from google.genai import types
 
-from config import client, MODEL
-from src.tools import (
+from app.config import client, MODEL
+from app.tools.tools import (
     calculate_mean,
     calculate_std,
     calculate_percentage
