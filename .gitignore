@@ -18,3 +18,4 @@ agent_analysis.ipynb
 langGraph_analysis.ipynb
 Dockerfile
 .dockerignore
+*.sqlite
